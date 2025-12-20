@@ -1,4 +1,4 @@
-### TLDR version 
+## TLDR version 
 
 **Personal preference for programming:**  
 - **Favorites programming paradigm:** Object-Oriented and Functional  
@@ -15,6 +15,6 @@
 
 ---
 
-### Formal verion
+### Formal version
 [Formal Version for those intersted.](Formal.md)
 
