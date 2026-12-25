@@ -1,8 +1,8 @@
 ## TLDR version 
-Due to the increase of AI usage everywhere, and by everywhere I mean it is not possible to find a platform without sign of AI usage every ten repos/posts/etc, I believe that it is a good time to do a rewrite to this (hopefully) to make this sounds more human and less of a machine. This is not a resume or a dev portforlio, please understand that. Therefore if you start saying something such as "Oh this is a terrible porfolio, it is so opinionated", it implies that you have not read this line carefully and perhaps you should be reading something else instead. 
+Due to the increase of AI usage everywhere, and by everywhere I mean it is not possible to find a platform without sign of AI usage every ten repos/posts/etc, I believe that it is a good time to do a rewrite to this (hopefully) to make this sounds more human and less of a machine. This is not a resume or a dev portfolio, please understand that. Therefore if you start saying something such as "Oh this is a terrible portfolio, it is so opinionated", it implies that you have not read this line carefully and perhaps you should be reading something else instead. 
 
 **Technical preference:**  
-- **Preferred programming tool:** Please give me a good compiler and mechanism that does not attempts to shoot my in my leg.    
+- **Preferred programming tool:** Please give me a good compiler and mechanism that does not attempts to shoot me in my leg.    
   - *Corollary 1:* I can deal with most of the language that has some static type checking (does not have to be strict), and have decent experience with things like Java, Dart (and Flutter), Rust, C. 
   - *Corollary 2:* languages with *only* dynamic typing are **not** for me, even though I can work with them, but the effort to test software created under this form of tool will be exponentially large due to huge number of runtime errors.  
 - **Related programming experience:**
@@ -26,5 +26,5 @@ I am more interested in the system side of things (e.g. Linux Kernel for custom 
 ---
 
 ### Formal version
-[Formal Version for those intersted.](Formal.md)
+[Formal Version for those interested.](Formal.md)
 
